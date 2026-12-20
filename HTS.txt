@@ -1,0 +1,25 @@
+HOW TO PUT LODESTAR ONLINE AND SHARE IT
+
+This folder is the whole app as a normal website. Nothing else is needed, no server and no accounts for your friends.
+
+STEP 1: Put it online (about 5 minutes, free)
+1. Go to https://app.netlify.com/drop in your browser.
+2. Drag this whole folder onto the page.
+3. Netlify gives you a link that ends in .netlify.app.
+4. Create a free Netlify account when it asks, so the site stays online. Sites that are not claimed may be removed after a short time.
+5. In Netlify, open Site configuration, then Change site name, and pick something friendly like lodestar-gabe.
+
+(GitHub Pages and Cloudflare Pages work too. Upload this folder's contents as the site root.)
+
+STEP 2: Send your friends this message
+"Open this link on your phone: <your link>
+iPhone: tap the Share button in Safari, then Add to Home Screen.
+Android: open the browser menu, then Install app or Add to Home screen.
+It opens like a normal app. Your plans are private and stay on your own phone."
+
+THINGS TO KNOW
+- Each person's data lives only on their own phone. You cannot see your friends' plans and they cannot see yours.
+- Phone and computer do not sync with each other.
+- On iPhone, use Safari for the first visit and add it to the Home Screen. Apps added this way keep their data safely.
+- Clearing browser data or deleting the app erases the plans. Settings has a Download backup button, worth pressing now and then. Import backup restores it.
+- To update the app later, drag the new folder onto the same Netlify site.
